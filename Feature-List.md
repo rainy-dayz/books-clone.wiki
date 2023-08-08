@@ -16,3 +16,7 @@ Reviews:
 - Users should be able to create new reviews for the book they bought.
 - Users should be able to update reviews they created.
 - Users should be able to delete reviews they created.
+
+Likes for Reviews:
+- User should be able to like a review created by another person.
+- User should be able to unlike a review that they like
