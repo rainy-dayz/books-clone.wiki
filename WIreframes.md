@@ -15,3 +15,6 @@ Reviews:
 
 Cart:
 ![Screen Shot 2023-08-07 at 7 15 07 PM](https://github.com/rainy-dayz/books-clone/assets/124620939/350ef2c8-c443-478c-b334-7c449eb2b7e8)
+
+Review Modal:
+![Screen Shot 2023-08-08 at 10 45 39 AM](https://github.com/rainy-dayz/books-clone/assets/124620939/17533a66-27f6-4fb4-a581-4fa3633a0074)
