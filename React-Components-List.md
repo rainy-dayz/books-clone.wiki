@@ -1,0 +1,12 @@
+- Books
+- Navigation
+- LoginFormModal
+- SignupFormModal
+- SingleBook
+- SingleGenre
+- Cart
+- Create Review
+- DeleteReview
+- SearchBar
+- EditReview
+- Reviews
