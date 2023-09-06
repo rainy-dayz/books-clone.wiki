@@ -31,6 +31,16 @@ store = {
       cartData
     },
   },
+wishlists: {
+    allWishlists: {
+      [wishlistId]: {
+        wishlistData,
+      },
+    },
+    singleWishlist: {
+      wishlistData
+    },
+  },
   reviews: {
    allReviews: {
      [reviewId]: {
@@ -39,6 +49,13 @@ store = {
    singleReview: {
      reviewData
      },
+   },
+   },
+likes: {
+   allLikes: {
+     [likeId]: {
+       likeData
+       },
    },
    },
  
