@@ -42,29 +42,50 @@
 
 ### Create Order
 
-* As a logged in _or_ logged out user, I want to be able to add books to my order.
+* As a logged in user, I want to be able to add books to my order.
   * When I'm on the `/books/:bookId` page:
     * I can add a book to my new order.
 
 ### Viewing Orders
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of all the books in my cart.
+* As a logged in user, I want to be able to view a selection of all the books in my cart.
   * When I'm on the `/checkout` page:
     * I can view the books in my cart.
      
 
 ### Updating Orders
 
-* As a logged in user  _or_ logged out user, I want to be able to edit the quantity of a book with a + or - button
+* As a logged in user, I want to be able to edit the quantity of a book with a + or - button
   * When I'm on the `/checkout` page:
     * I can click "+" or "-" to make permanent changes to Orders.
       * So that I can add a book to my cart.
 
 ### Deleting Orders
 
-* As a logged in user  _or_ logged out user , I want to be able to delete my books from my order by clicking a Delete button associated with the order in my cart.
+* As a logged in user, I want to be able to delete my books from my order by clicking a Delete button associated with the order in my cart.
   * When I'm on the `/checkout` page:
     * I can click "Delete" to permanently delete a book from my cart.
+
+## Wishlist
+
+### Create a Wishlist
+
+* As a logged in user, I want to be able to add books to my wishlist.
+  * When I'm on the `/books/:bookId` page:
+    * I can add a book to my wishlist.
+
+### Viewing my Wishlist
+
+* As a logged in user, I want to be able to view a selection of all the books in my wishlist.
+  * When I'm on the `/wishlists` page:
+    * I can view the books in my wishlist.
+     
+
+### Deleting Wishlist Books
+
+* As a logged in user, I want to be able to delete my books from my wishlist by clicking a Delete button associated with the book in my wishlist.
+  * When I'm on the `/wishlists` page:
+    * I can click "Delete" to permanently delete a book from my wishlist.
 
 ## Reviews
 
@@ -93,3 +114,24 @@
 * As a logged in user , I want to be able to delete my reviews for a book .
   * When I'm on the `/books/:bookId` page:
     * I can click "Delete" to permanently delete a review for a book.
+
+## Liking Reviews
+
+### Like a Review
+
+* As a logged in user, I want to be able to like a review posted by another user for a book i bought.
+  * When I'm on the `/books/:bookId` page:
+    * I can like a review for a book .
+
+### Viewing Review Likes
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of all the reviews and their likes for a book.
+  * When I'm on the `/books/:bookId` page:
+    * I can view the likes of all reviews for a book.
+     
+
+### Deleting Likes for Reviews
+
+* As a logged in user , I want to be able to delete my like of a review.
+  * When I'm on the `/books/:bookId` page:
+    * I can click "Unlike" to permanently delete a like for a review.
