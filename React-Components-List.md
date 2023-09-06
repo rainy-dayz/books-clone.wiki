@@ -10,3 +10,4 @@
 - SearchBar
 - EditReview
 - Reviews
+- Wishlists
