@@ -1,8 +1,9 @@
 Frontend Routes: 
 - Landing Page: "/"
 - Carts: "/carts"
-- Servers: "/genres/:genreId"
-- Single Server: "/books/:bookId"
+- Genres: "/genres/:genreId"
+- Single Book: "/books/:bookId"
+- Wishlist:"/wishlists"
 
 
 Backend Routes:
@@ -33,10 +34,20 @@ Cart Routes: '/api/carts'
 - Edit Cart:'/edit/<int:cartId>'
 - Delete Single Cart:'/delete/<int:cartId>'
 
+Wishlist Routes: '/api/wishlists'
+- Wishlist:'/wishlist'
+- Create Wishlist:'/<int:userId>/<int:bookId>'
+- Delete Single Book from Wishlist:'/delete/<int:wishlistId>'
+
 Review Routes: '/api/reviews'
 - Reviews:'/<int:bookId>'
 - Delete Review:'/delete/<int:reviewId>'
 - Create Review:'/<int:userId>/<int:bookId>'
 - Edit Review:'/edit/<int:reviewId>'
 - Single Review:'/<int:reviewId>'
+
+Like Review Routes: '/api/likes'
+- Likes:'/<int:reviewId>'
+- Create Like:'/<int:reviewId>/new'
+- Delete Like from Review:'/delete/<int:likeId>'
 
